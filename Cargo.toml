@@ -1,0 +1,11 @@
+[package]
+name = "joaf"
+description = "Jack of all Files"
+homepage = "https://github.com/joaf-rs/joaf"
+repository = "https://github.com/joaf-rs/joaf.git"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+version = "0.0.0"
+edition = "2024"
+
+[dependencies]
